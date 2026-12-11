@@ -2,7 +2,6 @@ using Microsoft.EntityFrameworkCore;
 using TrafficControlSystem.Data;
 using TrafficControlSystem.Models;
 
-//application entry point
 var builder = WebApplication.CreateBuilder(args);
 
 
@@ -35,7 +34,6 @@ app.UseRouting();
 
 app.UseAuthorization();
 
-//default route configuration for the application later change it as per your requirement
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Home}/{action=Index}/{id?}");

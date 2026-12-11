@@ -2,6 +2,7 @@
 using Microsoft.EntityFrameworkCore;
 using TrafficControlSystem.Models;
 
+//Creating this file to handle the database operations here instead of doing in the controller
 namespace TrafficControlSystem.Data
 {
     public class RegionPoleRepository
