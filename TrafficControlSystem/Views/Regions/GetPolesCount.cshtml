@@ -1,0 +1,29 @@
+﻿@* @Model TrafficControlSystem.Models.Region *@
+@model IEnumerable<RegionPoleCountDto>
+
+
+@{
+    ViewData["Title"] = "Poles Count by Region";
+}
+
+<h2>Poles Count by Region</h2>
+
+<table class="table table-striped table-bordered">
+    <thead>
+        <tr>
+            <th>State Name</th>
+            <th>Region Name</th>
+            <th>Pole Count</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.StateName</td>
+                <td>@item.RegionName</td>
+                <td>@item.PoleCount</td>
+            </tr>
+        }
+    </tbody>
+</table>

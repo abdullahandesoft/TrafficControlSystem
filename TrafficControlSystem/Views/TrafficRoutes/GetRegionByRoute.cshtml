@@ -1,0 +1,30 @@
+﻿@model IEnumerable<RegionByRouteDTO>
+
+
+@{
+    ViewData["Title"] = "Route by Region";
+}
+
+<h2>Route by Region</h2>
+
+<table class="table table-striped table-bordered">
+    <thead>
+        <tr>
+            <th>Region Name</th>
+            <th>Route Name</th>
+            <th>Starting Point</th>
+            <th>Ending Point</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.RegionName</td>
+                <td>@item.RouteName</td>
+                <td>@item.StartingPoint</td>
+                <td>@item.EndingPoint</td>
+            </tr>
+        }
+    </tbody>
+</table>

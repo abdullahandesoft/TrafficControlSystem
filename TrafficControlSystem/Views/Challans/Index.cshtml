@@ -1,0 +1,83 @@
+﻿@model IEnumerable<TrafficControlSystem.Models.Challan>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.ChallanNumber)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.VehiclePlateNo)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.IsHeavyVehicle)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ViolationType)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.FineAmount)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.IssuedAt)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PaymentStatus)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Camera)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Pole)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.ChallanNumber)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.VehiclePlateNo)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IsHeavyVehicle)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ViolationType)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FineAmount)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IssuedAt)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.PaymentStatus)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Camera.CameraId)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Pole.PoleId)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.ChallanId">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.ChallanId">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.ChallanId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
